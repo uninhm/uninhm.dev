@@ -31,12 +31,12 @@ Soit \(x \in ker PQ(u)\). D'après le théorème de Bézout,
 \exists U, V \in \mathbb{K}[X]: PU + QV = 1
 \]
 
-En évaluant \((1)\) en \(u\) on a
+En évaluant ces polynômes en \(u\), on a
 \[
 PU(u) + QV(u) = id_E
 \]
 
-En évaluant ces endomorphismes en \(x\) on retrouve
+En évaluant ces endomorphismes en \(x\), on retrouve
 {{< eq id="eq-x-decomposition" >}}
 \[
 PU(u)(x) + QV(u)(x) = x
@@ -44,13 +44,13 @@ PU(u)(x) + QV(u)(x) = x
 \]
 {{< /eq >}}
 
-Posons :
+Posons
 \[
 x_Q := PU(u)(x) \\
 x_P := QV(u)(x)
 \]
 
-On a :
+On a bien
 \[
 Q(u)(x_Q) = Q(u)(PU(u)(x)) = (Q(u) \circ PU(u))(x)
 = QPU(u)(x) = UPQ(u)(x) = U(u)(0_E) = 0_E
@@ -68,7 +68,7 @@ x = x_P + x_Q \in ker P(u) + ker Q(u)
 
 Soit \(x = x_P + x_Q \in ker P(u) + ker Q(u)\) avec \(x_P \in ker P(u)\) et \(x_Q \in ker Q(u)\).
 
-On a :
+On a
 \[
 PQ(u)(x) = PQ(u)(x_P + x_Q) = PQ(u)(x_P) + PQ(u)(x_Q)
 \]
@@ -78,11 +78,13 @@ Or,
 PQ(u)(x_P) = Q(u)(P(u)(x_P)) = Q(u)(0_E) = 0_E
 \]
 
-et similairement \(PQ(u)(x_Q) = 0_E\). D'où
+Et similairement \(PQ(u)(x_Q) = 0_E\). D'où
 \[
 x \in ker PQ(u)
 \quad \square
 \]
+
+---
 
 ## 3. \(ker P(u) \cap ker Q(u) = \{0_E\}\)
 
