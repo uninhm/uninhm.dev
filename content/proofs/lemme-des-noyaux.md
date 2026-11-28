@@ -17,9 +17,9 @@ ker PQ(u) = ker P(u) \oplus ker Q(u)
 \]
 
 **Démonstration.** Il suffit de montrer :
-1. \(ker PQ(u) \subseteq ker P(u) + ker Q(u)\)
-2. \(ker PQ(u) \supseteq ker P(u) + ker Q(u)\)
-3. \(ker P(u) \cap ker Q(u) = \{0_E\}\)
+1. [\(ker PQ(u) \subseteq ker P(u) + ker Q(u)\)](#1)
+2. [\(ker PQ(u) \supseteq ker P(u) + ker Q(u)\)](#2)
+3. [\(ker P(u) \cap ker Q(u) = \{0_E\}\)](#3)
 
 ---
 
