@@ -88,7 +88,7 @@ x \in ker PQ(u)
 
 ## 3. \(ker P(u) \cap ker Q(u) = \{0_E\}\)
 
-Soit \(x \in ker P(u) \cap ker Q(u)\). D'après l'[équation 1](#eq-x-decomposition) :
+Soit \(x \in ker P(u) \cap ker Q(u)\). D'après l'[équation 1](#eq-x-decomposition) (étant donné que l'on n'utilise aucune hypothèse sur \(x\)) :
 \[
 x = PU(u)(x) + QV(u)(x)
 \]
