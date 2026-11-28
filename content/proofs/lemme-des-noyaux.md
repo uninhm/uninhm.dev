@@ -7,7 +7,6 @@ showTableOfContents: false
 # tags: ["",]
 title: Lemme des noyaux
 type: "post"
-draft: true
 lang: fr
 ---
 
