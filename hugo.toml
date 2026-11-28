@@ -76,6 +76,13 @@ theme = 'gokarna'
         scroll-margin-top: 65px;
       }
 
+      /* Intro text on section list pages */
+      .list-content {
+        color: gray;
+        font-size: 0.95em;
+        margin-top: 20px;
+      }
+
       .katex-display {
         overflow-x: auto;
         overflow-y: hidden;

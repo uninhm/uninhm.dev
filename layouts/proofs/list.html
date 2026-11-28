@@ -1,0 +1,16 @@
+{{ define "main" }}
+    <div class="container list-posts">
+        <h1 class="list-title">{{ .Title | markdownify }}</h1>
+
+        {{ with .Content }}
+            <div class="list-content">{{ . }}</div>
+        {{ end }}
+
+        {{ range (where .Pages "Params.type" "post").GroupByDate "2006" }}
+        <h2 class="posts-year">{{ .Key }}</h2>
+        {{- range .Pages -}}
+            {{- partial "list-posts.html" . -}}
+        {{ end }}
+        {{ end }}
+    </div>
+{{ end }}
