@@ -52,14 +52,21 @@ x_P := QV(u)(x)
 
 On a bien
 \[
-Q(u)(x_Q) = Q(u)(PU(u)(x)) = (Q(u) \circ PU(u))(x)
-= QPU(u)(x) = UPQ(u)(x) = U(u)(0_E) = 0_E
+\begin{align*}
+Q(u)(x_Q) &= Q(u)(PU(u)(x)) \\
+          &= (Q(u) \circ PU(u))(x) \\
+          &= QPU(u)(x) \\
+          &= UPQ(u)(x) \\
+          &= U(u)(PQ(u)(x)) \\
+          &= U(u)(0_E) \\
+          &= 0_E
+\end{align*}
 \]
 
 Et similairement \(P(u)(x_P) = 0_E\). D'où
 \[
 x = x_P + x_Q \in ker P(u) + ker Q(u)
-\quad \square
+\tag*{$\square$}
 \]
 
 ---
@@ -70,18 +77,25 @@ Soit \(x = x_P + x_Q \in ker P(u) + ker Q(u)\) avec \(x_P \in ker P(u)\) et \(x_
 
 On a
 \[
-PQ(u)(x) = PQ(u)(x_P + x_Q) = PQ(u)(x_P) + PQ(u)(x_Q)
+\begin{align*}
+PQ(u)(x) &= PQ(u)(x_P + x_Q) \\
+         &= PQ(u)(x_P) + PQ(u)(x_Q)
+\end{align*}
 \]
 
 Or,
 \[
-PQ(u)(x_P) = Q(u)(P(u)(x_P)) = Q(u)(0_E) = 0_E
+\begin{align*}
+PQ(u)(x_P) &= Q(u)(P(u)(x_P)) \\
+           &= Q(u)(0_E) \\
+           &= 0_E
+\end{align*}
 \]
 
 Et similairement \(PQ(u)(x_Q) = 0_E\). D'où
 \[
 x \in ker PQ(u)
-\quad \square
+\tag*{$\square$}
 \]
 
 ---
@@ -94,6 +108,10 @@ x = PU(u)(x) + QV(u)(x)
 \]
 Ainsi,
 \[
-x = U(u)(P(u)(x)) + V(u)(Q(u)(x)) = 0_E + 0_E = 0_E
-\quad \square
+\begin{align*}
+x &= U(u)(P(u)(x)) + V(u)(Q(u)(x)) \\
+  &= 0_E + 0_E \\
+  &= 0_E
+\tag*{$\square$}
+\end{align*}
 \]
