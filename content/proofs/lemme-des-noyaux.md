@@ -10,7 +10,7 @@ type: "post"
 lang: fr
 ---
 
-**Théorème.** Soient \(P, Q \in \mathbb{K}[X]\) deux polynômes premiers entre eux et soit \(u \in \mathcal{L}(E)\) un endomorphisme d'un \(\mathbb{K}\)-espace vectoriel \(E\). Alors on a :
+**Théorème.** Soit \(\mathbb{K}\) un corps. Soient \(P, Q \in \mathbb{K}[X]\) deux polynômes premiers entre eux et soit \(u \in \mathcal{L}(E)\) un endomorphisme d'un \(\mathbb{K}\)-espace vectoriel \(E\). Alors on a :
 
 \[
 ker PQ(u) = ker P(u) \oplus ker Q(u)
