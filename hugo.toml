@@ -83,6 +83,29 @@ theme = 'gokarna'
         margin-top: 20px;
       }
 
+      /* Sticky footer in normal flow. The theme absolutely positions the
+         footer, which can leave it stranded mid-post when KaTeX expands the
+         content after the initial layout. */
+      body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        margin-bottom: 0;
+      }
+
+      body.blog-post.has-post-navigation {
+        margin-bottom: 0;
+      }
+
+      main#content {
+        flex: 1 0 auto;
+      }
+
+      .footer {
+        margin: 0 auto;
+        position: static;
+      }
+
       .katex-display {
         overflow-x: auto;
         overflow-y: hidden;
