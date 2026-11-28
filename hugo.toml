@@ -70,6 +70,12 @@ theme = 'gokarna'
       });
     </script>
     <style>
+      /* Keep in-page anchor targets (equations, footnotes, etc.) clear of the
+         fixed header. The theme only does this for headings. */
+      .post-content [id] {
+        scroll-margin-top: 65px;
+      }
+
       .katex-display {
         overflow-x: auto;
         overflow-y: hidden;
