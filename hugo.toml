@@ -27,8 +27,8 @@ theme = 'gokarna'
       defer
       src="https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/contrib/auto-render.min.js"
       integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh"
-      crossorigin="anonymous"
-      onload="renderMathInElement(document.body);">
+      crossorigin="anonymous">
+      <!-- onload="renderMathInElement(document.body);"> -->
     </script>
     <script>
       document.addEventListener("DOMContentLoaded", function() {
@@ -38,7 +38,12 @@ theme = 'gokarna'
             {left: '$$', right: '$$', display: true},     // block
             {left: '\\(', right: '\\)', display: false},  // inline
           ],
-          throwOnError : false
+          macros: {
+            "\\norm": "\\left\\|#1\\right\\|",
+            "\\abs": "\\left|#1\\right|",
+          },
+          globalGroup: true,
+          throwOnError : false,
         });
       });
     </script>
@@ -81,6 +86,10 @@ theme = 'gokarna'
         color: gray;
         font-size: 0.95em;
         margin-top: 20px;
+      }
+
+      .roman-list ol {
+        list-style-type: lower-roman;
       }
 
       /* Sticky footer in normal flow. The theme absolutely positions the
