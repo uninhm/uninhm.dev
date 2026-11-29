@@ -28,7 +28,7 @@ ker PQ(u) = ker P(u) \oplus ker Q(u)
 Soit \(x \in ker PQ(u)\). D'après le théorème de Bézout,
 
 \[
-\exists U, V \in \mathbb{K}[X]: PU + QV = 1
+\exists U, V \in \mathbb{K}[X],\; PU + QV = 1
 \]
 
 En évaluant ces polynômes en \(u\), on a
