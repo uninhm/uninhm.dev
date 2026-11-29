@@ -5,7 +5,7 @@ date: 2026-11-29T14:58:15+01:00
 lastmod: 2026-11-29
 showTableOfContents: false
 # tags: ["",]
-title: "Deriveé et convergence uniforme"
+title: "Derivée et convergence uniforme"
 type: "post"
 ---
 
