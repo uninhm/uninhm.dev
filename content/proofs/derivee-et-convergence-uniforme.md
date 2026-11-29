@@ -7,7 +7,6 @@ showTableOfContents: false
 # tags: ["",]
 title: "Deriveé et convergence uniforme"
 type: "post"
-draft: true
 ---
 
 **Théorème.** Soit \(I\) un intervalle borné d'intérieur non vide. Soit \((f_n)_{n \in \mathbb{N}}\) une suite de fonctions telle que :
