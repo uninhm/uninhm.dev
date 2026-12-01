@@ -1,4 +1,6 @@
-{{ $id := .Get "id" }}
+{{ $number := .Get "number" }}
+{{ $id := printf "eq-%s" $number }}
+{{ $equation := replace .Inner "\\]" (printf "\\tag{%s}\\]" $number) 1 }}
 <div class="equation-container" id="{{ $id }}">
-  <span class="equation-content">{{ .Inner | markdownify }}</span>
+  <span class="equation-content">{{ $equation | markdownify }}</span>
 </div>

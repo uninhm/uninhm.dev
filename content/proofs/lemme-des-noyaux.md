@@ -37,10 +37,9 @@ PU(u) + QV(u) = id_E
 \]
 
 En évaluant ces endomorphismes en \(x\), on retrouve
-{{< eq id="eq-x-decomposition" >}}
+{{< eq number="1" >}}
 \[
 PU(u)(x) + QV(u)(x) = x
-\tag{1}
 \]
 {{< /eq >}}
 
@@ -102,7 +101,7 @@ x \in ker PQ(u)
 
 ## 3. \(ker P(u) \cap ker Q(u) = \{0_E\}\)
 
-Soit \(x \in ker P(u) \cap ker Q(u)\). D'après l'[équation 1](#eq-x-decomposition) (étant donné que l'on n'utilise aucune hypothèse sur \(x\)) :
+Soit \(x \in ker P(u) \cap ker Q(u)\). D'après l'[équation 1](#eq-1) (étant donné que l'on n'utilise aucune hypothèse sur \(x\)) :
 \[
 x = PU(u)(x) + QV(u)(x)
 \]

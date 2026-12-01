@@ -59,18 +59,19 @@ Posons
 Puisque \(I\) est supposé borné et d'intérieur non vide, \[0 < d < \infty\]
 
 Par définition des hypothèses ii. et iii.
-{{< eq id="def-n1-n2" >}}
+{{< eq number="1" >}}
 \[
-\begin{align*}
-&\exists N_1 \in \mathbb{N},\;
+\exists N_1 \in \mathbb{N},\;
 \forall n \ge N_1,\;
 \norm{f'_n - g}_\infty < \frac{\varepsilon}{2d}
-\tag{1} \\[0.5em]
-&\exists N_2 \in \mathbb{N},\;
+\]
+{{< /eq >}}
+
+{{< eq number="2" >}}
+\[
+\exists N_2 \in \mathbb{N},\;
 \forall n \ge N_2,\;
 \abs{f_n(x_0) - f(x_0)} < \frac{\varepsilon}{2}
-\tag{2}
-\end{align*}
 \]
 {{< /eq >}}
 
@@ -90,12 +91,11 @@ h_n(x) &= \int_{x_0}^{x} h_n'(t)dt + h_n(x_0) \\
 \]
 
 donc
-{{< eq id="it-integrale" >}}
+{{< eq number="3" >}}
 \[
 \abs{h_n(x)}
 \le_{IT}
 \abs{\int_{x_0}^{x} h_n'(t)dt} + \abs{f_n(x_0) - f(x_0)}
-\tag{3}
 \]
 {{< /eq >}}
 
@@ -124,12 +124,12 @@ donc
 
 Ainsi, on a que le premier terme est inférieur à \(\frac{\varepsilon}{2}\).
 
-Pour le deuxième terme, d'après [\((2)\)](#def-n1-n2),
+Pour le deuxième terme, d'après [\((2)\)](#eq-1),
 \[
 \abs{f_n(x_0) - f(x_0)} < \frac{\varepsilon}{2}
 \]
 
-Finalement, [\((3)\)](#it-integrale) devient
+Finalement, [\((3)\)](#eq-3) devient
 \[
 \abs{h_n(x)} \lt \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
 \]

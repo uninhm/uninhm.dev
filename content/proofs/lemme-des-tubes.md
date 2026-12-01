@@ -36,10 +36,9 @@ lang: fr
    \]
    Par hypothèse, \(\{x_0\} \times F \subseteq O = \bigcup_{i \in I} U_i \times V_i\).
    Or, ceci est un recouvrement ouvert de \(\{x_0\} \times F\), qui est compact, donc il existe \(J \subseteq I\) fini tel que
-   {{< eq id="eq-1" >}}
+   {{< eq number="1" >}}
    \[
    \{x_0\} \times F \subseteq \bigcup_{j \in J} U_j \times V_j \subseteq O
-   \tag{1}
    \]
    {{< /eq >}}
 
