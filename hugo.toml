@@ -41,6 +41,7 @@ theme = 'gokarna'
           macros: {
             "\\norm": "\\left\\|#1\\right\\|",
             "\\abs": "\\left|#1\\right|",
+            "\\emptyset": "\\varnothing",
           },
           globalGroup: true,
           throwOnError : false,
